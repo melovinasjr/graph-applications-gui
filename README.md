@@ -4,6 +4,10 @@ Coursework project for Data Structures Lab 11.
 
 This project implements graph applications with a C graph engine and a Java Swing GUI. It supports minimum spanning tree, shortest path, articulation point detection, and verification workflows.
 
+## Preview
+
+![Graph Applications GUI preview](assets/preview.png)
+
 ## Coursework Note
 
 Built as an academic project to practice graph algorithms, command-line graph processing, GUI integration, and test-case verification.
@@ -50,4 +54,3 @@ GraphEngine.exe verify ..\tests\example2.txt 0 4
 - Test graphs in `tests/`
 - Sample screenshots in `screenshots/`
 - Original report as `report.pdf`
-
